@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Study Game 🎮</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="sidebar">
+  <h2 data-section="grade-section" class="active">Knowledge Test</h2>
+  <h2 data-section="subjects-section">Study Missions</h2>
+  <h2 data-section="fetch-section">Study Buddies</h2>
+  <h2 data-section="quote-section">Quotes</h2>
+  <h2 data-section="todo-section">Quests</h2>
+  <h2 data-section="key-section">Typing Challenge</h2>
+  <h2 data-section="gallery-section">Flashcards</h2>
+</div>
+
+<div class="main-content">
+  <!-- <div class="scoreboard" id="scoreboard">Score: 0 | Level: 1</div>  -->
+
+  <!-- Knowledge Test -->
+  <section id="grade-section">
+    <h2>Grade Calculator 🎓</h2>
+    <p>Enter 5 subject marks to calculate your grade!</p>
+    <div>
+      <input type="number" id="m1" placeholder="Chemistry">
+      <input type="number" id="m2" placeholder="Maths">
+      <input type="number" id="m3" placeholder="Physics">
+      <input type="number" id="m4" placeholder="Biology">
+      <input type="number" id="m5" placeholder="English">
+    </div>
+    <button class="primary" onclick="calculateGrade()">Complete Mission</button>
+    <p id="result">Your grade will appear here.</p>
+  </section>
+
+  <!-- Study Missions -->
+  <section id="subjects-section">
+    <h2>Study Missions</h2>
+    <div>
+      <input type="text" id="new-subject" placeholder="Subject">
+      <input type="number" id="new-hours" placeholder="Hours">
+      <button id="add-subject" class="primary">Add Mission</button>
+    </div>
+    <div style="margin-top:10px;">
+      <button id="show-names" class="alt">Show All</button>
+      <button id="filter-40" class="alt">Bonus &gt;40h</button>
+      <button id="total-hours" class="alt">Total Hours</button>
+    </div>
+    <div id="subjects-list"></div>
+  </section>
+
+  <!-- Study Buddies -->
+  <section id="fetch-section">
+    <h2>Study Buddies</h2>
+    <button id="load-users" class="primary">Load Buddies</button>
+    <div id="users-output"></div>
+  </section>
+
+  <!-- Quotes -->
+  <!-- <section id="quote-section">
+    <h2>Power-Up Quotes</h2>
+    <div id="quote-box" style="padding:10px; border:1px solid #45a29e; border-radius:6px;">"Collect quotes for energy!"</div>
+    <button id="change-quote" class="primary" style="margin-top:10px;">Get Quote</button>
+  </section> -->
+
+  <section id="quote-section">
+    <h2>Power-Up Quotes</h2>
+    <div id="quote-box" style="padding:10px; border:1px solid #45a29e; border-radius:6px;">
+        "Collect quotes for energy!"
+    </div>
+    <button id="change-quote" class="primary" style="margin-top:10px;">Get Quote</button>
+    <button id="change-style" class="primary" style="margin-top:10px;">Change Font, Color & Size</button>
+</section>
+
+  <!-- Quests -->
+  <section id="todo-section">
+    <h2>Quests</h2>
+    <div>
+      <input type="text" id="todo-input" placeholder="Add a quest">
+      <button id="add-todo" class="primary">Add Quest</button>
+    </div>
+    <ul id="todo"></ul>
+  </section>
+
+  <!-- Typing Challenge -->
+  <section id="key-section">
+    <h2>Typing Challenge</h2>
+    <input type="text" id="key-input" placeholder="Type fast and press Enter">
+    <div id="saved-notes"></div>
+  </section>
+
+  
+
+  <!-- Fullscreen Overlay -->
+  <div class="overlay" id="overlay">
+    <span id="overlay-title"></span>
+    <img id="overlay-img" src="" alt="Preview">
+    <div class="close-btn" id="close-btn">&times;</div>
+  </div>
+
+  <!-- Gallery -->
+    <!-- Flashcards -->
+  <section id="gallery-section">
+    <h2>📚 Flashcard Adventure</h2>
+
+    <!-- Fullscreen Overlay -->
+    <div class="overlay" id="overlay">
+      <span id="overlay-title"></span>
+      <img id="overlay-img" src="" alt="Preview">
+      <div class="close-btn" id="close-btn">&times;</div>
+    </div>
+
+    <!-- Gallery -->
+    <div class="gallery" id="gallery">
+      <img src="https://picsum.photos/id/1015/200/140" 
+           data-large="https://picsum.photos/id/1015/1000/700" 
+           data-title="Algebra">
+      <img src="https://picsum.photos/id/1025/200/140" 
+           data-large="https://picsum.photos/id/1025/1000/700" 
+           data-title="Biology">
+      <img src="https://picsum.photos/id/1035/200/140" 
+           data-large="https://picsum.photos/id/1035/1000/700" 
+           data-title="History">
+      <img src="https://picsum.photos/id/1045/200/140" 
+           data-large="https://picsum.photos/id/1045/1000/700" 
+           data-title="Chemistry">
+      <img src="https://picsum.photos/id/1055/200/140" 
+           data-large="https://picsum.photos/id/1055/1000/700" 
+           data-title="Physics">
+    </div>
+  </section>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
